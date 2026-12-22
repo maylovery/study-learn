@@ -108,7 +108,7 @@ return c.batchGetQuestionParam=t,c.batchGetQuestionParam;
 var e="."+n.classPrefix;
 i.on(t.dom,"tap",e+"show_detail_js",function(t){
 {
-var e=t.delegatedTarget,a=e.getAttribute("data-key"),n=(e.getAttribute("data-miniprogram-appid")||"wx3f84c32dc4b1e06b",
+var e=t.delegatedTarget,a=e.getAttribute("data-key"),n=(e.getAttribute("data-miniprogram-appid")||"",
 e.getAttribute("data-miniprogram-path")||c.detailPath+"?url="+encodeURIComponent(c.data[a].question_page_url)+"&bizNickname="+encodeURIComponent(c.data[a].biz_nickname));
 e.getAttribute("data-miniprogram-title")||"";
 }
@@ -128,7 +128,7 @@ onJsapiCallback:function(t){
 }):console.log("cant jumpOnTap");
 }),i.on(t.dom,"tap",e+"show_profile_js",function(t){
 {
-var e=t.delegatedTarget,a=(e.getAttribute("data-key"),e.getAttribute("data-miniprogram-appid")||"wx3f84c32dc4b1e06b",
+var e=t.delegatedTarget,a=(e.getAttribute("data-key"),e.getAttribute("data-miniprogram-appid")||"",
 e.getAttribute("data-miniprogram-path")||c.profilePath+"?biz="+encodeURIComponent(window.biz));
 e.getAttribute("data-miniprogram-title")||"";
 }
