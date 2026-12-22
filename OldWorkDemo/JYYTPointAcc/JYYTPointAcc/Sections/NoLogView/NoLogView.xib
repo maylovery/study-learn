@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="11762" systemVersion="16B2657" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="11757"/>
+        <capability name="Aspect ratio constraints" minToolsVersion="5.1"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="NoLogView" customModule="JYYTPointAcc" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="visitordiscover_feed_image_smallicon" translatesAutoresizingMaskIntoConstraints="NO" id="uiI-sX-Wvl">
+                    <rect key="frame" x="100" y="166" width="175" height="175"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="175" id="1WU-u1-HbG"/>
+                        <constraint firstAttribute="width" secondItem="uiI-sX-Wvl" secondAttribute="height" id="EiZ-HY-Fe4"/>
+                    </constraints>
+                </imageView>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="visitordiscover_feed_image_house" translatesAutoresizingMaskIntoConstraints="NO" id="DGi-rV-ylD">
+                    <rect key="frame" x="142.5" y="248.5" width="90" height="90"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="90" id="GEz-m7-RFN"/>
+                        <constraint firstAttribute="width" secondItem="DGi-rV-ylD" secondAttribute="height" id="Wc7-2i-G3q"/>
+                    </constraints>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="关注一些人，回这里看看有什么惊喜" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RyD-wP-BaL">
+                    <rect key="frame" x="67.5" y="366" width="240" height="36"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="240" id="qxf-UO-k2J"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qJn-17-Ehn">
+                    <rect key="frame" x="67.5" y="422" width="90" height="35"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="35" id="RAo-1L-QdC"/>
+                        <constraint firstAttribute="width" constant="90" id="ved-WK-nAK"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <state key="normal" title="注 册" backgroundImage="common_button_white_disable">
+                        <color key="titleColor" red="1" green="0.4388735701" blue="0.21729926599999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="registButtonClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="C75-vG-nVU"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aoX-EQ-Hzp">
+                    <rect key="frame" x="217.5" y="422" width="90" height="35"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="35" id="oNm-ik-ekE"/>
+                        <constraint firstAttribute="width" constant="90" id="vWE-VK-zdb"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <state key="normal" title="登 录" backgroundImage="common_button_white_disable">
+                        <color key="titleColor" red="0.66666666669999997" green="0.66666666669999997" blue="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="logginButtonClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="ld0-Aa-T3f"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="aoX-EQ-Hzp" firstAttribute="top" secondItem="qJn-17-Ehn" secondAttribute="top" id="1Wa-B9-E49"/>
+                <constraint firstItem="aoX-EQ-Hzp" firstAttribute="trailing" secondItem="RyD-wP-BaL" secondAttribute="trailing" id="3Cz-Fu-YZp"/>
+                <constraint firstItem="qJn-17-Ehn" firstAttribute="leading" secondItem="RyD-wP-BaL" secondAttribute="leading" id="5hP-vj-nBG"/>
+                <constraint firstItem="RyD-wP-BaL" firstAttribute="centerX" secondItem="DGi-rV-ylD" secondAttribute="centerX" id="FYJ-5c-75w"/>
+                <constraint firstItem="uiI-sX-Wvl" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="LHi-0x-Ksz"/>
+                <constraint firstItem="DGi-rV-ylD" firstAttribute="centerY" secondItem="uiI-sX-Wvl" secondAttribute="centerY" constant="40" id="bzO-lQ-P8g"/>
+                <constraint firstItem="qJn-17-Ehn" firstAttribute="top" secondItem="RyD-wP-BaL" secondAttribute="bottom" constant="20" id="d65-7Y-KjF"/>
+                <constraint firstItem="uiI-sX-Wvl" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" constant="-80" id="ivo-sI-9RB"/>
+                <constraint firstItem="RyD-wP-BaL" firstAttribute="top" secondItem="uiI-sX-Wvl" secondAttribute="bottom" constant="25" id="p27-0J-L9L"/>
+                <constraint firstItem="DGi-rV-ylD" firstAttribute="centerX" secondItem="uiI-sX-Wvl" secondAttribute="centerX" id="q0H-rp-t2S"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="iconImageView" destination="DGi-rV-ylD" id="42h-cA-3Yy"/>
+                <outlet property="logginButton" destination="aoX-EQ-Hzp" id="jqi-wV-uhA"/>
+                <outlet property="messageLable" destination="RyD-wP-BaL" id="GDd-cW-fPF"/>
+                <outlet property="regisButton" destination="qJn-17-Ehn" id="d8d-9W-tGl"/>
+                <outlet property="rotationView" destination="uiI-sX-Wvl" id="i7h-sL-LyA"/>
+            </connections>
+        </view>
+    </objects>
+    <resources>
+        <image name="common_button_white_disable" width="11" height="9"/>
+        <image name="visitordiscover_feed_image_house" width="94" height="90"/>
+        <image name="visitordiscover_feed_image_smallicon" width="175" height="175"/>
+    </resources>
+</document>

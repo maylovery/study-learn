@@ -1,0 +1,29 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/BaseComp/01-BaseCompPage",
+    "pages/BaseComp/02-FlexComPage",
+    "pages/SimpDemo/04-LoginDemoPage",
+    "pages/SimpDemo/06-UserInfoPage",
+    "pages/BaseComp/05-TimerPage",
+    "pages/BaseComp/03-ImageCasePage",
+    "pages/SimpDemo/04-ZhiHuReplyPage",
+    "pages/BaseComp/BaseCompEntry",
+    "pages/BaseComp/06-ReuseStylePage",
+    "pages/BaseComp/LoadingPage",
+    "pages/SimpDemo/GoodListPage",
+    "pages/SimpDemo/ZhiHuReplyPage",
+    "pages/BaseComp/BuilderPage",
+    "pages/BaseComp/BuilderParamPage",
+    "pages/StateDemo/StatePage",
+    "pages/StateDemo/StatePage2",
+    "pages/StateDemo/StatePage3",
+    "pages/StateDemo/StatePage4",
+    "pages/Storage/LocalStoragePage",
+    "pages/Storage/LocalStorePage2",
+    "pages/Storage/AppStoragePage",
+    "pages/Storage/AppStoragePage2",
+    "pages/NetWork/NetRequestDemo",
+    "pages/MeiTuan/MeiTuanEntryPage"
+  ]
+}
